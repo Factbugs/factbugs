@@ -35,20 +35,18 @@
     <section id="gallery" class="gallery" aria-label="Fact Bugs posters">
       <div class="slider" id="slider" data-lang="en" data-base="../" tabindex="0" aria-roledescription="carousel" aria-label="Fact Bugs posters">
         <div class="track" id="track"></div>
-
-        <button class="arrow prev" id="prev" aria-label="Previous">
+      </div>
+      <div class="controls">
+        <button class="ctrl" id="prev" aria-label="Previous">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
         </button>
-        <button class="arrow next" id="next" aria-label="Next">
+        <button class="ctrl" id="next" aria-label="Next">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
         </button>
-
-        <div class="hud">
-          <span class="count" id="count" aria-live="polite">1 / 1</span>
-          <button class="hud-btn" id="zoom" aria-label="Full screen">⤢</button>
-        </div>
+        <button class="ctrl ctrl-small" id="zoom" aria-label="Full screen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        </button>
       </div>
-      <p class="hint">Swipe or tap the arrows · Refresh the page for a new poster</p>
     </section>
 
     <section id="about" class="about">

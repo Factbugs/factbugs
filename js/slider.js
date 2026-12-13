@@ -9,7 +9,7 @@
   "use strict";
 
   const $ = (id) => document.getElementById(id);
-  const slider = $("slider"), track = $("track"), count = $("count");
+  const slider = $("slider"), track = $("track");
   const lightbox = $("lightbox"), lbImg = $("lbImg");
 
   const LANG = slider.dataset.lang || "all";   // "es" or "en"
@@ -68,7 +68,6 @@
     track.style.transform = "translateX(-100%)";
     void track.offsetWidth; // apply without animation
     track.classList.remove("dragging");
-    count.textContent = deck.length ? `${index + 1} / ${deck.length}` : "0 / 0";
     const hide = deck.length < 2;
     $("prev").hidden = hide; $("next").hidden = hide;
     if (deck[wrap(index + 2)]) { const i = new Image(); i.src = BASE + deck[wrap(index + 2)].src; }

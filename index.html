@@ -35,20 +35,18 @@
     <section id="gallery" class="gallery" aria-label="Carteles de Info Bicho">
       <div class="slider" id="slider" data-lang="es" data-base="" tabindex="0" aria-roledescription="carousel" aria-label="Carteles de Info Bicho">
         <div class="track" id="track"></div>
-
-        <button class="arrow prev" id="prev" aria-label="Anterior">
+      </div>
+      <div class="controls">
+        <button class="ctrl" id="prev" aria-label="Anterior">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
         </button>
-        <button class="arrow next" id="next" aria-label="Siguiente">
+        <button class="ctrl" id="next" aria-label="Siguiente">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
         </button>
-
-        <div class="hud">
-          <span class="count" id="count" aria-live="polite">1 / 1</span>
-          <button class="hud-btn" id="zoom" aria-label="Pantalla completa">⤢</button>
-        </div>
+        <button class="ctrl ctrl-small" id="zoom" aria-label="Pantalla completa">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        </button>
       </div>
-      <p class="hint">Desliza o toca las flechas · Recarga la página para ver otro cartel</p>
     </section>
 
     <section id="about" class="about">
