@@ -12,7 +12,7 @@ const OUT = path.join(ROOT, "_site");
 const MAX_SIDE = 2000;   // longest side in pixels
 const QUALITY = 82;
 const EXT = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".tif", ".tiff", ".avif"]);
-const COPY = ["index.html", "css", "js", ".nojekyll", "CNAME"];
+const COPY = ["index.html", "fact-bugs-en", "css", "js", ".nojekyll", "CNAME"];
 
 async function exists(p) { try { await fs.access(p); return true; } catch { return false; } }
 

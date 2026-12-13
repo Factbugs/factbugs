@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>INFO BICHO · FACT BUGS</title>
-  <meta name="description" content="Street art + insect love = draw attention to nature in urban areas. Arte urbano + amor por insectos.">
-  <meta property="og:title" content="INFO BICHO · FACT BUGS">
-  <meta property="og:description" content="Street art + insect love = draw attention to nature in urban areas.">
+  <title>INFO BICHO</title>
+  <meta name="description" content="Arte urbano + amor por insectos = llamar la atención a la naturaleza en las zonas urbanas.">
+  <meta property="og:title" content="INFO BICHO">
+  <meta property="og:description" content="Arte urbano + amor por insectos = llamar la atención a la naturaleza en las zonas urbanas.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#f3efe4">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐞</text></svg>">
@@ -16,57 +16,43 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip" href="#gallery">Saltar al contenido / Skip to content</a>
+  <a class="skip" href="#gallery">Saltar al contenido</a>
 
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Info Bicho home">
+    <a class="brand" href="./" aria-label="Info Bicho">
       <span class="brand-es">INFO BICHO</span>
       <span class="brand-en">FACT BUGS</span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#gallery">Galería</a>
-      <a href="#about">About</a>
+      <a href="./" class="is-current" aria-current="page" lang="es">Español</a>
+      <a href="fact-bugs-en/" lang="en">English</a>
+      <a href="#about">Acerca de</a>
       <a href="https://www.instagram.com/fact_bugs/" target="_blank" rel="noopener">IG</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section id="gallery" class="gallery" aria-label="Galería / Gallery">
-      <div class="toolbar">
-        <div class="filters" role="group" aria-label="Idioma / Language">
-          <button class="chip is-on" data-filter="all" aria-pressed="true">Todo · All</button>
-          <button class="chip" data-filter="es" aria-pressed="false">Español</button>
-          <button class="chip" data-filter="en" aria-pressed="false">English</button>
-        </div>
-        <button class="chip chip-ghost" id="shuffle" title="Mezclar / Shuffle">🔀 <span>Mezclar</span></button>
-      </div>
-
-      <div class="slider" id="slider" tabindex="0" aria-roledescription="carousel" aria-label="Fact Bugs">
+  <main>
+    <section id="gallery" class="gallery" aria-label="Carteles de Info Bicho">
+      <div class="slider" id="slider" data-lang="es" data-base="" tabindex="0" aria-roledescription="carousel" aria-label="Carteles de Info Bicho">
         <div class="track" id="track"></div>
 
-        <button class="arrow prev" id="prev" aria-label="Anterior / Previous">
+        <button class="arrow prev" id="prev" aria-label="Anterior">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
         </button>
-        <button class="arrow next" id="next" aria-label="Siguiente / Next">
+        <button class="arrow next" id="next" aria-label="Siguiente">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
         </button>
 
         <div class="hud">
-          <button class="hud-btn" id="play" aria-label="Pausa / Pause">❚❚</button>
           <span class="count" id="count" aria-live="polite">1 / 1</span>
-          <button class="hud-btn" id="zoom" aria-label="Pantalla completa / Full screen">⤢</button>
+          <button class="hud-btn" id="zoom" aria-label="Pantalla completa">⤢</button>
         </div>
-        <div class="progress"><span id="bar"></span></div>
       </div>
-      <p class="hint">Desliza o toca las flechas · Swipe or tap the arrows</p>
+      <p class="hint">Desliza o toca las flechas · Recarga la página para ver otro cartel</p>
     </section>
 
     <section id="about" class="about">
       <div class="about-card">
-        <h2>What is FACT BUGS?</h2>
-        <p class="equation">Street art <b>+</b> insect love <b>=</b> draw attention to nature in urban areas</p>
-      </div>
-      <div class="about-card alt" lang="es">
         <h2>¿Qué es INFO BICHO?</h2>
         <p class="equation">Arte urbano <b>+</b> amor por insectos <b>=</b> llamar la atención a la naturaleza en las zonas urbanas</p>
       </div>
@@ -79,7 +65,7 @@
   </footer>
 
   <div class="lightbox" id="lightbox" hidden>
-    <button class="lb-close" id="lbClose" aria-label="Cerrar / Close">✕</button>
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">✕</button>
     <img id="lbImg" alt="">
   </div>
 

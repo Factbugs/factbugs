@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FACT BUGS</title>
+  <meta name="description" content="Street art + insect love = draw attention to nature in urban areas.">
+  <meta property="og:title" content="FACT BUGS">
+  <meta property="og:description" content="Street art + insect love = draw attention to nature in urban areas.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐞</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#gallery">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Info Bicho">
+      <span class="brand-es">FACT BUGS</span>
+      <span class="brand-en">INFO BICHO</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="../" lang="es">Español</a>
+      <a href="./" class="is-current" aria-current="page" lang="en">English</a>
+      <a href="#about">About</a>
+      <a href="https://www.instagram.com/fact_bugs/" target="_blank" rel="noopener">IG</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="gallery" class="gallery" aria-label="Fact Bugs posters">
+      <div class="slider" id="slider" data-lang="en" data-base="../" tabindex="0" aria-roledescription="carousel" aria-label="Fact Bugs posters">
+        <div class="track" id="track"></div>
+
+        <button class="arrow prev" id="prev" aria-label="Previous">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+        </button>
+        <button class="arrow next" id="next" aria-label="Next">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+
+        <div class="hud">
+          <span class="count" id="count" aria-live="polite">1 / 1</span>
+          <button class="hud-btn" id="zoom" aria-label="Full screen">⤢</button>
+        </div>
+      </div>
+      <p class="hint">Swipe or tap the arrows · Refresh the page for a new poster</p>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-card">
+        <h2>What is FACT BUGS?</h2>
+        <p class="equation">Street art <b>+</b> insect love <b>=</b> draw attention to nature in urban areas</p>
+      </div>
+      <a class="ig" href="https://www.instagram.com/fact_bugs/" target="_blank" rel="noopener">IG @fact_bugs</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> INFO BICHO · FACT BUGS</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <img id="lbImg" alt="">
+  </div>
+
+  <script src="../js/photos.js"></script>
+  <script src="../js/slider.js"></script>
+</body>
+</html>
